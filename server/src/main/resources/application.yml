@@ -1,0 +1,16 @@
+server:
+  port: 8083
+
+logging:
+  level:
+    org.springframework.security: DEBUG
+    org.springframework.security.oauth2: TRACE
+    org.springframework.security.oauth2.server.authorization: TRACE
+    org.springframework.security.oauth2.client: DEBUG
+    org.springframework.web.client: DEBUG
+
+spring:
+  security:
+    user:
+      name: user
+      password: 123456

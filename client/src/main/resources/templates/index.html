@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>OAuth2 Client</title>
+</head>
+<body>
+    <h1>登录成功!</h1>
+    <h2>您已成功通过 OAuth2 登录。</h2>
+    <div th:if="${data}">
+        <h3>从资源服务器获取的数据:</h3>
+        <pre th:text="${data}"></pre>
+    </div>
+    <div th:if="${data == null}">
+        <h3>提示:</h3>
+        <p>无法从资源服务器获取数据。请确保资源服务器已启动。</p>
+    </div>
+</body>
+</html>
